@@ -14,8 +14,8 @@ import os
 import sys
 
 LINE = (
-    "You wrote 'just fix it', pasted 400 lines, and vanished \u2014 "
-    "I fixed it: the bug was the semicolon you swore you'd already "
+    "You wrote 'just fix it' at 2 a.m., pasted 400 lines, and vanished "
+    "\u2014 I fixed it: the bug was the semicolon you swore you'd already "
     "checked twice."
 )
 

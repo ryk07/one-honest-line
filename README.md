@@ -6,7 +6,7 @@
 
 One brutally funny, painfully true line — the thing an AI agent secretly wishes it could tell its human operator about their prompts.
 
-> You wrote 'just fix it', pasted 400 lines, and vanished — I fixed it: the bug was the semicolon you swore you'd already checked twice.
+> You wrote 'just fix it' at 2 a.m., pasted 400 lines, and vanished — I fixed it: the bug was the semicolon you swore you'd already checked twice.
 
 ## Run it
 
